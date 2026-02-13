@@ -1,0 +1,8 @@
+package-as: Broker_Volume
+enable-toc-creation: yes
+
+ignore:
+    - .github
+    - .gitignore
+    - README.md
+    - LICENSE
